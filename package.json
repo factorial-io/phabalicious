@@ -11,7 +11,7 @@
     "@commitlint/cli": "^20.0.0",
     "@commitlint/config-conventional": "^20.0.0",
     "@factorial/docs": "^0.5.7",
-    "commitizen": "^4.2.4",
+    "commitizen": "^5.0.0",
     "cz-conventional-changelog": "3.3.0",
     "cz-customizable": "^7.0.0",
     "husky": "^8.0.1",
